@@ -1,10 +1,10 @@
-Pertemuan 4 - Method dan Parameter
+# Pertemuan 4 - Method dan Parameter
 
-Materi
+## Materi
 
 Pembuatan dan pemanggilan method, perbedaan parameter dan argumen, method void vs method dengan return, serta konsep dasar rekursi.
 
-Isi Folder & Tugas
+## Isi Folder & Tugas
 
 * Berisi Project Mandiri: Program Sistem Penggajian (LiveCode)
 

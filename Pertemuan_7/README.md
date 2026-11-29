@@ -1,10 +1,10 @@
-Pertemuan 7 - Memory Management
+# Pertemuan 7 - Memory Management
 
-Materi
+## Materi
 
 Cara kerja memori Java saat eksekusi program, meliputi Call Stack, Heap Space, Call Frame, perbedaan variabel sederhana dan variabel referensi, serta Garbage Collection.
 
-Isi Folder & Tugas
+## Isi Folder & Tugas
 
 * Berisi Project Mandiri: Program Sistem Penggajian 
 

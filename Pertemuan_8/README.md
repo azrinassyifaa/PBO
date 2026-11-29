@@ -1,10 +1,10 @@
-Pertemuan 8 - Inheritance Basic
+# Pertemuan 8 - Inheritance Basic
 
-Materi
+## Materi
 
 Konsep dasar inheritance (pewarisan), hubungan superclass dan subclass, penggunaan keyword extends, super, dan protected, serta jenis-jenis inheritance.
 
-Isi Folder & Tugas
+## Isi Folder & Tugas
 
 Program latihan pewarisan, melalui studi kasus:
 

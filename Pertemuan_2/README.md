@@ -1,10 +1,10 @@
-Pertemuan 2 - Tipe Data, Variabel, dan Operator
+# Pertemuan 2 - Tipe Data, Variabel, dan Operator
 
-Materi
+## Materi
 
 Penggunaan tipe data (int, double, boolean, char, String) 
 
-Deklarasi variabel, aturan case-sensitive, operator aritmatika dan perbandingan, serta perintah cetak (print dan println).
+## Deklarasi variabel, aturan case-sensitive, operator aritmatika dan perbandingan, serta perintah cetak (print dan println).
 
 Isi Folder
 

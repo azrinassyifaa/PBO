@@ -1,10 +1,10 @@
-Pertemuan 6 - Implementasi Studi Kasus
+# Pertemuan 6 - Implementasi Studi Kasus
 
-Materi
+## Materi
 
 Penyusunan program multi-class yang saling berelasi, pembacaan input pengguna menggunakan Scanner, serta penggabungan percabangan dan perhitungan logika bisnis.
 
-Isi Folder & Tugas
+## Isi Folder & Tugas
 
 * Berisi Project Mandiri: Program Sistem Penggajian 
 

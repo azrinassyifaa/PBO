@@ -1,10 +1,10 @@
-Pertemuan 5 - Encapsulation
+# Pertemuan 5 - Encapsulation
 
-Materi
+## Materi
 
 Pembungkusan data dan method dalam satu class, information hiding, penggunaan access modifier (private dan public), serta pembuatan setter dan getter.
 
-Isi Folder & Tugas
+## Isi Folder & Tugas
 
 * Berisi Project Mandiri: Program Sistem Penggajian 
 

@@ -1,10 +1,10 @@
-Pertemuan 3 - Control Statement
+# Pertemuan 3 - Control Statement
 
-Materi
+## Materi
 
 Pengaturan alur logika program menggunakan struktur percabangan if, else if, else, serta switch-case (termasuk case, break, dan default).
 
-Isi Folder
+## Isi Folder
 
 1. Membuat Program percabangan kondisi serta logika pengambilan keputusan.
 
