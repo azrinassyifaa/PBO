@@ -1,4 +1,4 @@
-package Pertemuan9;
+package Pertemuan_7;
 
 public class GajiKaryawan {
     private double gajiPokok;
@@ -11,6 +11,7 @@ public class GajiKaryawan {
         this.potonganKoperasi = potonganKoperasi;
     }
 
+    // --- SETTER & GETTER ---
     public void setGajiPokok(double gajiPokok) { this.gajiPokok = gajiPokok; }
     public double getGajiPokok() { return gajiPokok; }
 
@@ -23,8 +24,9 @@ public class GajiKaryawan {
     public void setTotalGaji(double totalGaji) { this.totalGaji = totalGaji; }
     public double getTotalGaji() { return totalGaji; }
 
+    // MATERI PERTEMUAN 7
     public double hitungTotalGaji(double pokok, int lembur, double potongan, double bonus) {
-        double upahLembur = 50000;
+        double upahLembur = 50000; 
         double totalSementara = (pokok + (lembur * upahLembur)) - potongan;
         return totalSementara + bonus;
     }

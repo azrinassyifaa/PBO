@@ -1,19 +1,16 @@
-package Pertemuan6;
+package Pertemuan_9;
 
 public class GajiKaryawan {
-    // Enkapsulasi: Atribut private untuk urusan finansial
     private double gajiPokok;
     private int jamLembur;
     private double potonganKoperasi;
     private double totalGaji;
 
-    // KONSTRUKTOR untuk data lembur dan potongan
     public GajiKaryawan(int jamLembur, double potonganKoperasi) {
         this.jamLembur = jamLembur;
         this.potonganKoperasi = potonganKoperasi;
     }
 
-    // --- SETTER & GETTER ---
     public void setGajiPokok(double gajiPokok) { this.gajiPokok = gajiPokok; }
     public double getGajiPokok() { return gajiPokok; }
 
@@ -26,9 +23,9 @@ public class GajiKaryawan {
     public void setTotalGaji(double totalGaji) { this.totalGaji = totalGaji; }
     public double getTotalGaji() { return totalGaji; }
 
-    // Method Perhitungan Gaji (Function & Parameter)
-    public double hitungTotalGaji(double pokok, int lembur, double potongan) {
+    public double hitungTotalGaji(double pokok, int lembur, double potongan, double bonus) {
         double upahLembur = 50000;
-        return (pokok + (lembur * upahLembur)) - potongan;
+        double totalSementara = (pokok + (lembur * upahLembur)) - potongan;
+        return totalSementara + bonus;
     }
 }

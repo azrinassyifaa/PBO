@@ -1,12 +1,12 @@
-package Pertemuan7;
+package Pertemuan_6;
 
 public class DataKaryawan {
-    // Enkapsulasi
+    // Enkapsulasi: Atribut private untuk profil karyawan
     private String nama;
     private String jabatan;
     private int golongan;
 
-    // KONSTRUKTOR (masuk heap)
+    // KONSTRUKTOR: Menginisialisasi data saat objek pertama kali dibuat
     public DataKaryawan(String nama, String jabatan, int golongan) {
         this.nama = nama;
         this.jabatan = jabatan;

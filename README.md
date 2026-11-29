@@ -1,26 +1,29 @@
 📚 Pemrograman Berorientasi Objek (PBO) - Java
 
-Repository ini berisi kumpulan kode program, kuis, dan studi kasus proyek mandiri untuk mata kuliah Pemrograman Berorientasi Objek (Object-Oriented Programming) menggunakan bahasa pemrograman Java.
-
 📂 Struktur Folder & Materi
-Berikut adalah rincian materi yang tersimpan di dalam repository ini:
 
-1. Pertemuan 1 - Pertemuan 3: Pengenalan konsep dasar OOP (Class & Object), tipe data, variabel, operator, method, serta Control Statement (if-else dan switch-case).
-2. Pertemuan 4 - Pertemuan 5: Penerapan Enkapsulasi (Encapsulation), Information Hiding, Access Modifier (private, public), Constructor, serta Method Setter & Getter.
-3. Pertemuan 6: Studi kasus penerapan objek berelasi menggunakan input interaktif (Scanner).
-4. Pertemuan 7: Implementasi konsep Memory Management (Call Stack, Heap Space, Call Frame, dan siklus variabel referensi) pada sistem penggajian.
-5. Pertemuan 8 - Pertemuan 9: Implementasi Inheritance (Pewarisan) menggunakan extends, super, access modifier protected, dan Method Overriding pada proyek sistem penggajian (KaryawanTetap & KaryawanKontrak).
-6. QuizUTS: 
+Berisi latihan/kuis, serta pengembangan Project Mandiri: Program Sistem Penggajian Karyawan 
 
-💻 Studi Kasus Utama: Sistem Penggajian Karyawan
+Ringkasan Materi per Pertemuan
 
-Proyek mandiri yang dikembangkan secara bertahap dari pertemuan ke pertemuan meliputi:
-DataKaryawan: Superclass yang menyimpan atribut profil dasar karyawan (nama, jabatan, golongan).
-KaryawanTetap & KaryawanKontrak: Subclass turunan yang mewarisi profil dasar karyawan dan menambahkan atribut spesifik (tunjangan kesehatan & durasi kontrak).
-GajiKaryawan: Kelas logika perhitungan gaji pokok, upah lembur, potongan koperasi, bonus jabatan, hingga total gaji.
-SistemPenggajian: Kelas utama (Main Class) yang menangani input pengguna dan menampilkan struk rincian gaji.
+Pertemuan 1: Pengenalan konsep dasar Object-Oriented Programming (OOP), class, object, atribut, dan method.
 
+Pertemuan 2: Tipe data, variabel, aturan penulisan sintaks Java, operator dasar, dan perintah input/output.
 
-✨ Author
-Azrina
-Mahasiswa Teknik Informatika - Mata Kuliah Pemrograman Berorientasi Objek
+Pertemuan 3: Control statement dan percabangan (if-else, if-else if-else, serta switch-case).
+
+Pertemuan 4: Method, parameter, argumen, return value (void vs tipe data), dan dasar rekursi.
+
+Pertemuan 5: Encapsulation, information hiding, access modifier (private, public), serta setter dan getter.
+
+Pertemuan 6: Penerapan objek berelasi, pemisahan class, dan pengolahan input interaktif pada studi kasus.
+
+Pertemuan 7: Memory management di Java (Call Stack, Heap Space, Call Frame, variabel referensi, dan Garbage Collection).
+
+Pertemuan 8: Dasar inheritance (pewarisan), superclass, subclass, keyword extends, super, protected, serta latihan kuis pewarisan.
+
+Pertemuan 9: Implementasi lanjutan inheritance pada studi kasus proyek, method overriding, dan berbagai jenis pewarisan.
+
+💻 Tentang Studi Kasus Proyek
+
+Studi kasus utama yang dikembangkan bertahap dalam repositori ini adalah Sistem Penggajian Karyawan. Program ini dimulai dari pengelolaan data karyawan dan perhitungan gaji (gaji pokok berdasarkan golongan, bonus berdasarkan jabatan, upah lembur, serta potongan koperasi), lalu berkembang dengan penerapan enkapsulasi, alur memori pada Call Stack dan Heap, hingga pewarisan (inheritance) untuk membedakan jenis karyawan seperti KaryawanTetap dan KaryawanKontrak.
