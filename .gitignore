@@ -1,1 +1,1 @@
-"*.class" | Out-File -FilePath .gitignore -Encoding utf8
+﻿*.class
