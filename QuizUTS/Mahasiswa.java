@@ -24,7 +24,7 @@ class Mahasiswa {
             System.out.println("Nilai Tugas tidak valid, nilai harus 0-100!");
         }
     }  
-
+    
     public double getnilaiTugas(){
         return this.nilaiTugas;
     }
