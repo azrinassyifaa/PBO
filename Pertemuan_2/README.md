@@ -4,9 +4,9 @@
 
 Penggunaan tipe data (int, double, boolean, char, String) 
 
-## Deklarasi variabel, aturan case-sensitive, operator aritmatika dan perbandingan, serta perintah cetak (print dan println).
+Deklarasi variabel, aturan case-sensitive, operator aritmatika dan perbandingan, serta perintah cetak (print dan println).
 
-Isi Folder
+## Isi Folder
 
 Program latihan variabel dan operasi perhitungan dasar, melalui studi kasus:
 
