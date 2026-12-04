@@ -8,4 +8,4 @@ Pengaturan alur logika program menggunakan struktur percabangan if, else if, els
 
 1. Membuat Program percabangan kondisi serta logika pengambilan keputusan.
 
-2. Project Mandiri Program Sistem Penggajian 
+2. Project Mandiri Program Sistem Penggajian.

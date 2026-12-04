@@ -10,4 +10,4 @@ Deklarasi variabel, aturan case-sensitive, operator aritmatika dan perbandingan,
 
 Program latihan variabel dan operasi perhitungan dasar, melalui studi kasus:
 
-1. Menghitung Luas Tabung
+1. Menghitung Luas Tabung.

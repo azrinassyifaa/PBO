@@ -8,4 +8,4 @@ Penerapan inheritance pada proyek mandiri menggunakan DataKaryawan sebagai super
 
 * Berisi Project Mandiri: Program Sistem Penggajian (LiveCode)
 
-  Mengimplementasikan materi terkait Inherantance (pewarisan) ke dalam Program Sistem Penggajian
+  Mengimplementasikan materi terkait Inherantance (pewarisan) ke dalam Program Sistem Penggajian.

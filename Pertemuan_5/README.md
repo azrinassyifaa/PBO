@@ -6,7 +6,7 @@ Pembungkusan data dan method dalam satu class, information hiding, penggunaan ac
 
 ## Isi Folder & Tugas
 
-* Berisi Project Mandiri: Program Sistem Penggajian 
+* Berisi Project Mandiri: Program Sistem Penggajian.
 
   1. Penerapan enkapsulasi pada class.
   

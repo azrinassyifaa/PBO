@@ -3,7 +3,7 @@
 # 📂 Struktur Folder & Materi
 
 Berisi latihan/kuis, serta pengembangan Project Mandiri: Program Sistem Penggajian Karyawan 
-Ringkasan Materi per Pertemuan
+Ringkasan Materi per Pertemuan.
 
 **Pertemuan 1:** Pengenalan konsep dasar Object-Oriented Programming (OOP), class, object, atribut, dan method.
 

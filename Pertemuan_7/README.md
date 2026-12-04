@@ -6,6 +6,6 @@ Cara kerja memori Java saat eksekusi program, meliputi Call Stack, Heap Space, C
 
 ## Isi Folder & Tugas
 
-* Berisi Project Mandiri: Program Sistem Penggajian 
+* Berisi Project Mandiri: Program Sistem Penggajian.
 
   Memecah class dengan beberapa file. Serta Implementasi terkait materi Memory Management.

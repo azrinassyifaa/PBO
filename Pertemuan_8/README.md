@@ -8,8 +8,8 @@ Konsep dasar inheritance (pewarisan), hubungan superclass dan subclass, pengguna
 
 Program latihan pewarisan, melalui studi kasus:
 
-1. MainEmployee
+1. MainEmployee.
 
-2. MainFruits
+2. MainFruits.
 
-3. MainPerson
+3. MainPerson.

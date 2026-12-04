@@ -8,4 +8,4 @@ Penyusunan program multi-class yang saling berelasi, pembacaan input pengguna me
 
 * Berisi Project Mandiri: Program Sistem Penggajian 
 
-  Pengembangan project serta mengimplementasikan materi pada pertemuan ini 
+  Pengembangan project serta mengimplementasikan materi pada pertemuan ini.
