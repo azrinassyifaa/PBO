@@ -1,3 +1,5 @@
+package QuizUTS;
+
 import java.util.Scanner;
 
 class Buku {
